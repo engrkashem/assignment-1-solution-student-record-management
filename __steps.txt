@@ -1,0 +1,15 @@
+1. Add student
+    a. Name (not empty, not numbers(123))
+    b. Roll (not empty, must be integer, not duplicate)
+    c. Email (not empty)
+    d. Department (not empty)
+
+2. View students
+
+3. Search student
+    (partial searching)
+
+4. Remove student
+    (by roll)
+
+5. Exit
